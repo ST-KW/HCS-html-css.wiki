@@ -47,7 +47,26 @@ https://www.w3resource.com/html/HTML-block-level-and-inline-elements.php
 
 img ist inline / block element
 
+Was ist bootstrap?
+Eine Bibliothek/Framework für Designs & Komponenten.
 
+Welche Input-Types kennst du?
+text, submit, radio, checkbox, select, textarea, hidden
 
+Wozu ist das action-Attribut im form tag?
+Dahin werden die Daten übergeben werden.
 
+Welche Attribute hat ein "sauberes" a tag.
+href, aria-label, target, titel
 
+Warum wird css als extra datei gespeichert und nicht ins html gepackt?
+Performance, Ladezeiten, Caching, Übersichtlichkeit, nur einmal ändern
+
+wozu ist das Name Attribut bei input feldern?
+Als Referenz um sie bei der Übergabe zu erkennen, also der Name der get-Parameter.
+
+Wie definiert man üblicherweise eine Navigation?
+Mit <nav> Tags und beispielsweise <div>, <ul> und <li> Tags.
+
+Was sind die drei Hauptelemente einer HTML Struktur?
+<html> <head> <body>
