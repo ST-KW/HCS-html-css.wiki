@@ -49,7 +49,5 @@ img ist inline / block element
 
 
 
-###aria web accessibility standard
-* http://web-accessibility.carnegiemuseums.org/foundations/aria/
-alt eher SEO, aria für Behinderte
+
 
