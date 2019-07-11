@@ -70,3 +70,29 @@ Mit <nav> Tags und beispielsweise <div>, <ul> und <li> Tags.
 
 Was sind die drei Hauptelemente einer HTML Struktur?
 <html> <head> <body>
+
+Was ist ein Framework?
+Ein Rahmenwerk, aus dem man sie bedienen kann.
+
+Ist HTML ein Framework?
+Nein, HTML ist ein XML Standard. Eine Seitenbeschreibungssprache.
+
+Unterschied zwischen Responsive & Adaptiven Design?
+Fließend vs. gerastert.
+
+fluid vs. container bei bootstrap
+
+Wann brauchen wir den Input-Type hidden?
+Um z.B. bei gleichen Eingabefeldern unterscheiden zu können.
+Um Bots zu erkennen die in honeycombs (Honigwabe) ihre Daten eintragen.
+
+Wofür ist das name-Attribut der input-Felder wichtig?
+Name der get-parameter
+
+Was sind GET-Parameter?
+Die Daten die übergeben werden. Felder & Werte.
+
+Wie setzt sich das Box-Model zusammen?
+margin (outer-width), padding, boarder, content (ohne content, ein strich)
+
+Größe ist boarder, padding und content.
