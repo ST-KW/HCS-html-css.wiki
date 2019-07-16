@@ -83,7 +83,7 @@ Fließend vs. gerastert.
 fluid vs. container bei bootstrap
 
 Wann brauchen wir den Input-Type hidden?
-Um z.B. bei gleichen Eingabefeldern unterscheiden zu können.
+Um z.B. bei gleichen Formularfeldern unterscheiden zu können.
 Um Bots zu erkennen die in honeycombs (Honigwabe) ihre Daten eintragen.
 
 Wofür ist das name-Attribut der input-Felder wichtig?
@@ -108,3 +108,9 @@ Welches Element ist weder ein Block noch ein Inline Element.
 
 Was sagt die bootstrap Klasse colum md-6 aus?
 Auf einem Pad (ab 768 Pixel) wird die halbe Breite verwendet. Achtung ab xs ist 6 die volle Größe nicht 12 (wie ab md)
+
+Wie verhält sich die Container & die Container fluid Klasse?
+Adaptiv & Responsiv (fließend)
+
+Welche Zeichentabelle kennst du?
+ASCII
