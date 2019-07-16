@@ -96,3 +96,15 @@ Wie setzt sich das Box-Model zusammen?
 margin (outer-width), padding, boarder, content (ohne content, ein strich)
 
 Größe ist boarder, padding und content.
+
+Was ist http?
+Ein Protokoll zum übertragen von Daten.
+
+Welche Wege gibt es um Daten auf den Server zu übertragen (und zurück)?
+get & post, cookies, url, ajax
+
+Welches Element ist weder ein Block noch ein Inline Element.
+<img>
+
+Was sagt die bootstrap Klasse colum md-6 aus?
+Auf einem Pad (ab 768 Pixel) wird die halbe Breite verwendet. Achtung ab xs ist 6 die volle Größe nicht 12 (wie ab md)
