@@ -114,3 +114,29 @@ Adaptiv & Responsiv (fließend)
 
 Welche Zeichentabelle kennst du?
 ASCII
+
+Was ist Ajax?
+
+Asynchronous JavaScript and XML, ist ein Konzept der asynchronen Datenübertragung zwischen einem Browser und dem Server. Dieses ermöglicht es, HTTP-Anfragen durchzuführen, während eine HTML-Seite angezeigt wird, und die Seite zu verändern, ohne sie komplett neu zu laden.
+
+https://de.wikipedia.org/wiki/Ajax_(Programmierung)
+
+Wie selektiert man ein Element mit CSS?
+
+#id (eher für Java Script) oder class (eher für CSS)
+
+Was bedeuten die -- bei Klassennamen?
+
+Die Variante. (Namenskonvention BEM)
+
+Ist das bootstrap Grid adaptiv oder responsive?
+
+Beides. Container -> adaptiv bei xs responsive, fluid -> responsive
+
+Welche Nachteile hat eine Tabelle als Layout einer Seite?
+Starr, man muss im Zweifel Scrollen, große Displays werden nicht ausgenutzt. Keine Umschaltung Horizontal / vertikal bei Mobilgeräten.
+
+Was ist der Unterschied zwischen padding und margin?
+Padding ist der Abstand Inhalt zum Rand (Border), Margin ist der Abstand vom Rand (Border) zum nächsten Bereich.
+
+New Button.
