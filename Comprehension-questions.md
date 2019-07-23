@@ -15,6 +15,19 @@ img
 meta
 input
 
+Wieviel padding hat ein Bild?
+0
+
+2 Elemente untereinander mit margin 10px
+
+Abstand dazwischen auch 10px weil addiert sich nicht. Es sei denn man nutzt inline "block"
+
+Was passiert wenn man 2 inline block elemente (margin 0) mit je 50% nebeneinander positioniert.
+
+Sie sind untereinander. Weil es ein Abstand zwischen den Elementen gibt, denn sie werden wie Text interpretiert.
+
+Weche Arten kenn ihr um ein CSS Element zu selektieren?
+id und class
 attribute img tag?
 src
 alt
