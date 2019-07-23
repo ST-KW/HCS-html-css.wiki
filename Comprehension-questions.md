@@ -153,3 +153,5 @@ Was ist der Unterschied zwischen padding und margin?
 Padding ist der Abstand Inhalt zum Rand (Border), Margin ist der Abstand vom Rand (Border) zum nächsten Bereich.
 
 New Button.
+
+Hausaufgabe: Seite mit Pop-up (800x600px) darüber, mobil aber noch sichtbar.
