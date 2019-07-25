@@ -155,3 +155,25 @@ Padding ist der Abstand Inhalt zum Rand (Border), Margin ist der Abstand vom Ran
 New Button.
 
 Hausaufgabe: Seite mit Pop-up (800x600px) darüber, mobil aber noch sichtbar.
+
+Welche 5 Möglichkeiten haben wir um ein Element horizontal zu zentrieren?
+
+<center></center> text-align
+über margin (Außenabstand)
+über padding (den Innenabstand)
+absolut
+flex
+
+Was macht position absolut mit einem Element?
+
+Mit position:absolute kann man Elemente losgelöst vom Textfluss positionieren, an eine Stelle, die per left, right, top und bottom festgelegt wird. Eine Lücke bleibt dabei nicht bestehen. Größenangaben, wie width und height, oder Abstände, wie margin und padding, sind ebenfalls möglich. (https://wiki.selfhtml.org/wiki/CSS/Eigenschaften/Positionierung/position)
+
+Worauf bezieht sich die absolute Positionierung?
+Sie ist absolut zum Parent-Element, wenn das Parent-Element Relative ist, sonst auf die Seite.
+
+Unterschied zwischen em und rem?
+
+Wieviel Prozent entspricht 2em?
+200% vom Parent.
+
+
