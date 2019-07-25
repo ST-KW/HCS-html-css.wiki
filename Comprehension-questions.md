@@ -176,4 +176,6 @@ Unterschied zwischen em und rem?
 Wieviel Prozent entspricht 2em?
 200% vom Parent.
 
-
+Hausaufgabe: 
+* Schließen-Kreuz im Popup und Popup verschwindet ohne die Seit neu zu laden wenn man auf Hintergrund klickt.
+* Box mit Box shadow Generator einen Schatten verpassen
