@@ -106,7 +106,7 @@ Was sind GET-Parameter?
 Die Daten die übergeben werden. Felder & Werte.
 
 Wie setzt sich das Box-Model zusammen?
-margin (outer-width), padding, boarder, content (ohne content, ein strich)
+margin (outer-width), boarder, padding, content (ohne content, ein strich)
 
 Größe ist boarder, padding und content.
 
@@ -179,3 +179,22 @@ Wieviel Prozent entspricht 2em?
 Hausaufgabe: 
 * Schließen-Kreuz im Popup und Popup verschwindet ohne die Seit neu zu laden wenn man auf Hintergrund klickt.
 * Box mit Box shadow Generator einen Schatten verpassen
+
+Was bedeutet position:absolute?
+Das Element wird aus dem DOM-tree genommen und orientiert sich an dem übergeordneten Element wenn es position:relative gesetzt hat.
+
+Was bedeutet position:fixed?
+Ein Block mit position: fixed ist im Viewport fixiert – dem sichtbaren Ausschnitts des Dokuments im Browserfenster.
+https://www.mediaevent.de/css/position-fixed.html
+
+Was bedeutet der selector :target?
+Hier wird definiert was passiert wenn man einen Link klickt, der auf das Element zeigt was vor dem Doppelpunkt steht.
+
+Wie zentriere ich ein Element mit Hilfe von margin?
+margin=auto
+
+Was macht die klasse md-6?
+Auf Geräten unter oder gleich 768px fullscreen, darüber ein halber Screen.
+
+wie ist das Box-Model aufgebaut?
+margin (outer-width), boarder, padding, content (ohne content, ein strich)
