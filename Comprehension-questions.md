@@ -198,3 +198,36 @@ Auf Geräten unter oder gleich 768px fullscreen, darüber ein halber Screen.
 
 wie ist das Box-Model aufgebaut?
 margin (outer-width), boarder, padding, content (ohne content, ein strich)
+
+Welche Möglichkeiten gibt es um Elemente zu selektieren?
+
+#id, Klasse, Pseudoselektor
+
+Was bedeuten Wertigkeiten in css?
+Wann werden welche Eigenschaften übernommen? Es wird die höhere Wertigkeit angezeigt.
+https://css-tricks.com/specifics-on-css-specificity/#article-header-id-1
+
+Was macht important? Und kann man es überschreiben? 
+
+Wenn zwei Selektoren dieselbe Wertigkeit haben, was entscheidet?
+Die Positionierung im Quellcode. Der letzte gewinnt.
+
+Was ist flex?
+https://blog.kulturbanause.de/2013/07/einfuhrung-in-das-flexbox-modell-von-css/
+display: flex; bzw. Flexbox modell, Art Dinge zu positionieren, nach außen ähnlich einem Block Element.
+(block, inline, inline-block, flex)
+Wichtig: man muss es auf das Parent-Element setzen nicht auf das was positioniert werden muss.
+
+Welche drei Styles muss ich setzen um ein Element mit flex horizontal und vertikal zu zentrieren?
+
+display: flex;
+align-items: center;
+justify-content: center;
+https://demos.scotch.io/visual-guide-to-css3-flexbox-flexbox-playground/demos/
+
+Was ist der Z-Index?
+Die Position in der 3. Dimension (der Tiefe). Je größer die Zahl, desto weiter vorn im viewport ist die Schicht.
+
+Ohne Z-Index die Tiefe bestimmen?
+Reihenfolge im Code und aus dem DOM rausnehmen.
+
