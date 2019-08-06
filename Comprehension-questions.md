@@ -232,3 +232,5 @@ Ohne Z-Index die Tiefe bestimmen?
 Reihenfolge im Code und aus dem DOM rausnehmen.
 
 Hausaufgabe Untermenü
+ * hover, hintergrundfarbe ändern
+ * Abstand, padding, hover, schatten 
