@@ -239,4 +239,14 @@ Was bedeutet vh.
 Viewport height in Prozent.
 
 Container, hat zwei Elemente und align-items: stretch; was passsiert?
-Dehnt sich auf die maximale Größe des Parent aus.
+Dehnt sich auf die maximale Höhe des Parent aus.
+
+Was ist der Unterschied zwischen Margin & Padding und wie verhalten sie sich untereinander?
+Margin ist der Abstand vom Viewport bzw. anderen Elementen zum Rahmen (border). Padding ist der Abstand vom Inhalt zum Rahmen.
+
+Bei Inline-Block addieren sich margin
+Bei Block verschmelzen sie im sinne von, der größere bleibt bestehen. Bei 10 und 5 bleibt 10.
+
+Padding addiert sich immer.
+
+
