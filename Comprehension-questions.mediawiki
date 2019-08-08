@@ -249,4 +249,7 @@ Bei Block verschmelzen sie im sinne von, der größere bleibt bestehen. Bei 10 u
 
 Padding addiert sich immer.
 
+Wann kann top, left, right, bottom zur Positionierung genutzt werden?
+position: absolute oder position: fixed muss das element haben
+
 
