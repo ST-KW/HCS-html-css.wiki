@@ -201,7 +201,7 @@ margin (outer-width), boarder, padding, content (ohne content, ein strich)
 
 Welche Möglichkeiten gibt es um Elemente zu selektieren?
 
-#id, Klasse, Pseudoselektor
+#id, Klasse, Tag name, Pseudoselektor
 
 Was bedeuten Wertigkeiten in css?
 Wann werden welche Eigenschaften übernommen? Es wird die höhere Wertigkeit angezeigt.
@@ -234,3 +234,9 @@ Reihenfolge im Code und aus dem DOM rausnehmen.
 Hausaufgabe Untermenü
  * hover, hintergrundfarbe ändern
  * Abstand, padding, hover, schatten 
+
+Was bedeutet vh.
+Viewport height in Prozent.
+
+Container, hat zwei Elemente und align-items: stretch; was passsiert?
+Dehnt sich auf die maximale Größe des Parent aus.
