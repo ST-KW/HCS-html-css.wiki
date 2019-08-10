@@ -121,3 +121,9 @@ doskey gitlog=git log --graph --pretty=format:"%Cred%h%Creset -%C(yellow)%d%Cres
 Alias (gitlog) Linux / MacOS
 
 Alias: git config --global alias.lg "log --color --graph --pretty=format:'%Cred%h%Creset -%C(yellow)%d%Creset %s %Cgreen(%cr) %C(bold blue)<%an>%Creset' --abbrev-commit"
+
+Versionen
+
+git tag 1.0
+
+setzt ein tag 1.0 z.B. als Version
