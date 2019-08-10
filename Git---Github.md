@@ -106,3 +106,14 @@ Fast-forward
  2 files changed, 26 insertions(+)
  create mode 100644 Katze-01.jpg
  create mode 100644 index.html
+
+Hübsches git log (Windows)
+
+git log --graph --pretty=format:"%Cred%h%Creset -%C(yellow)%d%Creset %s %Cgreen(%cr) %C(bold blue)<%an>%Creset" --abbrev-commit
+
+Hübsches git log (Linux / MacOS)
+
+git log --graph --pretty=format:'%Cred%h%Creset -%C(yellow)%d%Creset %s %Cgreen(%cr) %C(bold blue)<%an>%Creset' --abbrev-commit
+
+Alias (gitlog) unter Windows
+doskey gitlog=git log --graph --pretty=format:"%Cred%h%Creset -%C(yellow)%d%Creset %s %Cgreen(%cr) %C(bold blue)<%an>%Creset" --abbrev-commit
