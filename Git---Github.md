@@ -88,4 +88,5 @@ Deleted branch Branch-01 (was 8c5b7a9).
 C:\Users\st\Documents\storage\HamburgCodingSchool\github>git branch
 * master
 
-C:\Users\st\Documents\storage\HamburgCodingSchool\github>
+git log zeigt alles an
+git revert COMMITID setzt den Zustand auf den Zustand vor dem commit mit der COMMITID zurück.
