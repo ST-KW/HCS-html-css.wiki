@@ -132,3 +132,5 @@ https://nvie.com/posts/a-successful-git-branching-model/
 
 https://git-scm.com/book/de/v2
 https://pages.github.com/
+
+Commit Message Format: (angular) https://github.com/angular/angular/blob/master/CONTRIBUTING.md#commit
