@@ -90,3 +90,19 @@ C:\Users\st\Documents\storage\HamburgCodingSchool\github>git branch
 
 git log zeigt alles an
 git revert COMMITID setzt den Zustand auf den Zustand vor dem commit mit der COMMITID zurück.
+
+Diffs von Binärdateien kann GIT nicht anzeigen.
+
+Mergen
+
+git branch / git checkout master
+In den "Master" wechseln und den gewünschten Branch mergen
+git merge index 
+
+Updating 8c5b7a9..df9d8d9
+Fast-forward
+ Katze-01.jpg | Bin 0 -> 7453 bytes
+ index.html   |  26 ++++++++++++++++++++++++++
+ 2 files changed, 26 insertions(+)
+ create mode 100644 Katze-01.jpg
+ create mode 100644 index.html
