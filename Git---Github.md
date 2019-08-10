@@ -29,3 +29,63 @@ git add DATEINAME -> bringt die genannte Datei auf die Stage
 git add . -> bringt alle geänderten Dateien im Repository auf Stage.
 git commit -m "Nachricht" bringt committed die Änderung mit Nachricht (commit message).
 git commit --ament -m "neue Nachricht" ändert die commit message.
+
+Branches
+git branch
+
+...\HamburgCodingSchool\github>git branch
+* master
+
+...\HamburgCodingSchool\github>git checkout -b Branch-01
+Switched to a new branch 'Branch-01'
+
+..\HamburgCodingSchool\github>
+
+git checkout -b Branch-01 legt einen neuen Branch an und wechselt in den Branch Branch-01
+
+C:\Users\st\Documents\storage\HamburgCodingSchool\github>git branch
+* master
+
+C:\Users\st\Documents\storage\HamburgCodingSchool\github>git checkout -b Branch-01
+Switched to a new branch 'Branch-01'
+
+C:\Users\st\Documents\storage\HamburgCodingSchool\github>git branch
+* Branch-01
+  master
+
+C:\Users\st\Documents\storage\HamburgCodingSchool\github>git checkout -b Branch-02
+Switched to a new branch 'Branch-02'
+
+C:\Users\st\Documents\storage\HamburgCodingSchool\github>git branch
+  Branch-01
+* Branch-02
+  master
+
+C:\Users\st\Documents\storage\HamburgCodingSchool\github>git checkout Branch-01
+Switched to branch 'Branch-01'
+
+C:\Users\st\Documents\storage\HamburgCodingSchool\github>git branch
+* Branch-01
+  Branch-02
+  master
+
+C:\Users\st\Documents\storage\HamburgCodingSchool\github>git branch -d Branch-02
+Deleted branch Branch-02 (was 8c5b7a9).
+
+C:\Users\st\Documents\storage\HamburgCodingSchool\github>git branch
+* Branch-01
+  master
+
+C:\Users\st\Documents\storage\HamburgCodingSchool\github>git branch -d Branch-01
+error: Cannot delete branch 'Branch-01' checked out at 'C:/Users/st/Documents/storage/HamburgCodingSchool/github'
+
+C:\Users\st\Documents\storage\HamburgCodingSchool\github>git checkout master
+Switched to branch 'master'
+
+C:\Users\st\Documents\storage\HamburgCodingSchool\github>git branch -d Branch-01
+Deleted branch Branch-01 (was 8c5b7a9).
+
+C:\Users\st\Documents\storage\HamburgCodingSchool\github>git branch
+* master
+
+C:\Users\st\Documents\storage\HamburgCodingSchool\github>
