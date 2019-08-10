@@ -127,3 +127,7 @@ Versionen
 git tag 1.0
 
 setzt ein tag 1.0 z.B. als Version
+
+https://nvie.com/posts/a-successful-git-branching-model/
+
+https://git-scm.com/book/de/v2
