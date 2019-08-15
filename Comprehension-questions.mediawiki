@@ -252,4 +252,25 @@ Padding addiert sich immer.
 Wann kann top, left, right, bottom zur Positionierung genutzt werden?
 position: absolute oder position: fixed muss das element haben
 
+Welche Pseudo-Selektoren kennst du?
 
+:link	
+:visited
+:active	
+:hover	
+:focus
+:target
+:nth-child 
+
+Es gibt noch viele weitere ... .
+
+Was bedeuten zwei __ im Klassennamen.
+
+Es handet sich um einen BEM - Block Element modifier.
+
+Was sagen zwei Bindestriche im Klassennamen aus?
+
+Es definiert die Variante.
+
+btn--disabled
+btn--fat
