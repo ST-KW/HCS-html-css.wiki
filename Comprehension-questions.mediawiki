@@ -274,3 +274,15 @@ Es definiert die Variante.
 
 btn--disabled
 btn--fat
+
+Was ist ein Pseudoelement?
+
+Wie auch Pseudo-klassen können Pseudoelemente einem Selektor hinzugefügt werden, aber statt einzelne Zustände ermöglichen sie das gestalten eines einzelnen Teils von einem Element.
+
+Info zwischendurch: https://graphemica.com/
+
+Welche drei Parameter benötigt eine Transition?
+
+property 
+duratuion
+timing-function 
