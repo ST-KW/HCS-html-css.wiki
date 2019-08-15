@@ -286,3 +286,6 @@ Welche drei Parameter benötigt eine Transition?
 property 
 duratuion
 timing-function 
+
+Was macht der CSS Selector +?
+Selektiert Elemente die direkt danach kommen.
