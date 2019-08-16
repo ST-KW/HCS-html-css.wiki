@@ -1,12 +1,9 @@
-# Links
+in der Regel gab es am Anfang jeder Stunde ein paar Fragen und die passenden Antworten. Diese sind nicht immer allgemein gültig, voll umfassend und abschließend beantwortet. Sie beziehen sich in der Regel auf die vergangene Stunde. 
 
-* https://www.advancedwebranking.com/html/
-* https://www.w3schools.com/tags/
-
-## the most important html elements
-html
-head
-body
+Wie lauten die drei wichtigsten HTML Elemente?
+    1. <html>
+    2. <head>
+    3. <body>
 
 no content
 
