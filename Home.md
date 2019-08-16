@@ -6,4 +6,7 @@ Diese Codeschnipsel, Texte, Beispiele und Hinweise sind Notizen, Gedanken und Te
 https://www.advancedwebranking.com/html/
 
 * Auflistung aller HTML Tags mit Beschreibung und Informationen:  
-https://www.w3schools.com/tags/  
+https://www.w3schools.com/tags/
+
+* HTML, CSS & JavaScript Editor mit Real-time (live) Vorschau:   
+https://liveweave.com/
