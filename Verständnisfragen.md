@@ -4,20 +4,55 @@ In der Regel gab es am Anfang jeder Stunde ein paar Fragen und die passenden Ant
     1. <html>
     2. <head>
     3. <body>
+*Statistische Quelle: https://www.advancedwebranking.com/html/*
 
 ### Welche HTML Elemente haben keinen Inhalt (no content) bzw. werden leere Elemente genannt (empty elements)?
+Vier Beispiele:
 
-br
-img
-meta
-input
+    <br>
+    <img>
+    <meta>
+    <input>
+*Siehe auch: https://www.w3.org/TR/html4/index/elements.html*
 
-Wieviel padding hat ein Bild?
-0
+### Wieviel padding (Innenabstand) hat ein Bild?
 
-2 Elemente untereinander mit margin 10px
+Null.
 
-Abstand dazwischen auch 10px weil addiert sich nicht. Es sei denn man nutzt inline "block"
+*Siehe auch: https://wiki.selfhtml.org/wiki/Box-Modell*
+
+### Wie verhalten sich zwei Elemente untereinander mit margin 10px?
+
+Der Abstand zwischen den Elementen ist auch 10px weil sich margin nicht addiert. Hat ein Element einen größeren margin (Außenabstand), wird dieser genutzt. Nutzt man jedoch display: inline-block; werden die Außenabstände der Elemente addiert.
+
+    <!DOCTYPE html>
+    <html>
+    <head>
+    <title>margin test</title>
+  
+      <style>
+        .box { 
+          border: 1px solid red;
+          margin: 10px;
+        }
+        
+        .box20 {
+          border: 1px solid blue;
+          margin: 20px
+        }
+      </style>
+      
+    </head>
+    <body>
+
+    <div class="box">Element margin: 10px</div>
+    <div class="box20">Element margin: 20px</div>
+    <div class="box">Element margin: 10px</div>
+    <div class="box">Element margin: 10px</div>
+    
+    </body>
+    </html>
+
 
 Was passiert wenn man 2 inline block elemente (margin 0) mit je 50% nebeneinander positioniert.
 
