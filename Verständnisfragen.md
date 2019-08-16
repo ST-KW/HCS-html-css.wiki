@@ -54,11 +54,33 @@ Der Abstand zwischen den Elementen ist auch 10px weil sich margin nicht addiert.
     </html>
 
 
-Was passiert wenn man 2 inline block elemente (margin 0) mit je 50% nebeneinander positioniert.
+### Was passiert wenn man zwei inline-block Elemente (margin: 0;) mit je width: 50% nebeneinander positioniert?
 
-Sie sind untereinander. Weil es ein Abstand zwischen den Elementen gibt, denn sie werden wie Text interpretiert.
+Die Annahme, sie sind untereinander, weil es ein Abstand zwischen den Elementen gibt, denn sie werden wie Text interpretiert ist falsch. Sie sind nebeneinander.
 
-Weche Arten kenn ihr um ein CSS Element zu selektieren?
+    <!DOCTYPE html>
+    <html>
+    <head>
+    <title>margin test</title>
+      
+      <style>
+        .box {
+          display: inline-block;
+          margin: 0;
+          width: 50%;
+         }
+        
+      </style>
+      
+    </head>
+    <body>
+    
+    <div class="box">Element 1</div><div class="box">Element 2</div>
+    
+    </body>
+    </html>
+
+Weche Arten kennt ihr um ein CSS Element zu selektieren?
 id und class
 attribute img tag?
 src
