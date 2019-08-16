@@ -2,5 +2,5 @@ Diese Codeschnipsel, Texte, Beispiele und Hinweise sind Notizen, Gedanken und Te
 
 #Links
 
-* https://www.advancedwebranking.com/html/
-* https://www.w3schools.com/tags/
+* https://www.advancedwebranking.com/html/ :: Statistiken zur Nutzung von HTML Elementen.
+* https://www.w3schools.com/tags/ :: Auflistung aller HTML Tags mit Beschreibung und Informationen.
