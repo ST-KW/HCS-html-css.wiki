@@ -1,12 +1,11 @@
-# Fragen?
 In der Regel gab es am Anfang jeder Stunde ein paar Fragen und die passenden Antworten. Diese sind nicht immer allgemein gültig, voll umfassend und abschließend beantwortet. Sie beziehen sich in der Regel auf die vergangene Stunde. 
 
-## Wie lauten die drei wichtigsten HTML Elemente?
+### Wie lauten die drei wichtigsten HTML Elemente?
     1. <html>
     2. <head>
     3. <body>
 
-## Welche HTML Elemente haben keinen Inhalt (no content) bzw. werden leere Elemente genannt (empty elements)?
+### Welche HTML Elemente haben keinen Inhalt (no content) bzw. werden leere Elemente genannt (empty elements)?
 
 br
 img
