@@ -131,6 +131,13 @@ Mit Pseudoklassen, wenn ein Element nicht aufgrund seiner semantischen Bedeutung
 
 *Siehe auch: https://wiki.selfhtml.org/wiki/CSS/Tutorials/Einstieg/Selektoren*
 
+Selektor mit +
+Attribusselektor []
+
+[type=“text”] {
+ border: 5px solid red;
+}
+
 attribute img tag?
 src
 alt
@@ -427,3 +434,20 @@ Warum benutzen wir BEM?
 BEM is a design methodology that helps you to create reusable components and code sharing in front-end development.
 
 Wichtig: dass sich das CSS nicht in die "Quere" kommt. CSS soll spezifischer gemacht werden.
+
+was bedeutet before / after (CSS Pseudoselektoren)
+
+Die Pseudoelemente ::before und ::after erzeugen ein beliebig formatierbares Element, das innerhalb des angesprochenen Elements vor bzw. nach dem tatsächlich vorhandenen Inhalt eingefügt wird.
+
+Was muss mindesten gesetzt sein, damit ein Pseudoelement in den Dev Tools angezeigt wird.
+
+Es muss Inhalt haben (aber auch wenn er leer ist).
+
+Was ist SCSS?
+
+Sass (Syntactically Awesome Stylesheets) ist eine Stylesheet-Sprache, die als CSS-Präprozessor mit Variablen, Schleifen und vielen anderen Funktionen, die Cascading Style Sheets (CSS) nicht mitbringen, die Erstellung von CSS vereinfacht und die Pflege großer Stylesheets erleichtert. 
+
+https://de.wikipedia.org/wiki/Sass_(Stylesheet-Sprache)
+
+Was kann ich allesmit den Devtools in  Chrome machen?
+https://developers.google.com/web/tools/chrome-devtools/
