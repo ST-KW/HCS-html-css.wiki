@@ -91,15 +91,15 @@ Zum Beispiel:
 
 ### Weche Arten kennst du, um CSS Elemente zu selektieren?
 
-1. Mit dem id-Selektor.
+Mit dem id-Selektor.
 
-    #warnung {
-     color: red;
-    }
+     #warnung {
+      color: red;
+     }
 
-    <div id="warnung">Hier nicht parken!</div>
+     <div id="warnung">Hier nicht parken!</div>
 
-2. Mit dem class-Selektor.
+Mit dem class-Selektor.
 
     .warnung {
      color: red;
@@ -112,7 +112,7 @@ Zum Beispiel:
     <div class="warnung">Hier nicht parken!</div>
     <p class="warnung">Hier nicht halten!</p>
 
-3. Mit Typselektoren, um Elemente eines bestimten Typs anzusprechen.
+Mit Typselektoren, um Elemente eines bestimten Typs anzusprechen.
 
     h1 { 
        color: yellowgreen; 
@@ -123,7 +123,7 @@ Zum Beispiel:
       border-radius: 10px; 
     }
 
-4. Mit Pseudoklassen, wenn ein Element nicht aufgrund seiner semantischen Bedeutung, sondern aufgrund seiner Position innerhalb der Webseite besonders formatiert werden soll.
+Mit Pseudoklassen, wenn ein Element nicht aufgrund seiner semantischen Bedeutung, sondern aufgrund seiner Position innerhalb der Webseite besonders formatiert werden soll.
 
     tr:nth-child(odd) {
        background-color: gray ;
