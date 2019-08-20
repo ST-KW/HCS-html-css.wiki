@@ -99,7 +99,8 @@ Zum Beispiel:
 
     <div id="warnung">Hier nicht parken!</div>
 
-2. 
+2. Mit dem class-Selektor.
+
     .warnung {
      color: red;
     }
