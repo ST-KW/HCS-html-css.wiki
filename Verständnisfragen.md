@@ -66,6 +66,7 @@ Die Annahme, sie sind untereinander, weil es ein Abstand zwischen den Elementen 
       <style>
         .box {
           display: inline-block;
+          background-color: #808080;
           margin: 0;
           width: 50%;
          }
@@ -80,8 +81,53 @@ Die Annahme, sie sind untereinander, weil es ein Abstand zwischen den Elementen 
     </body>
     </html>
 
-Weche Arten kennt ihr um ein CSS Element zu selektieren?
-id und class
+Sie sind erst untereinander, wenn die Elemente durch einen Umbruch oder ein Leerzeichen getrennt werden.
+Zum Beispiel:
+
+     <div class="box">Element 1</div> <div class="box">Element 2</div>
+
+     <div class="box">Element 1</div>
+     <div class="box">Element 2</div>
+
+### Weche Arten kennst du, um CSS Elemente zu selektieren?
+
+1. Mit dem id-Selektor.
+
+    #warnung {
+     color: red;
+    }
+
+    <div id="warnung">Hier nicht parken!</div>
+
+2. 
+    .warnung {
+     color: red;
+    }
+
+    p.warnung {
+     border: 1px solid red;
+    }
+
+    <div class="warnung">Hier nicht parken!</div>
+    <p class="warnung">Hier nicht halten!</p>
+
+3. Mit Typselektoren, um Elemente eines bestimten Typs anzusprechen.
+
+    h1 { 
+       color: yellowgreen; 
+     }
+     
+    h1, h2 { 
+      background-color: gray;
+      border-radius: 10px; 
+    }
+
+4. Mit Pseudoklassen, wenn ein Element nicht aufgrund seiner semantischen Bedeutung, sondern aufgrund seiner Position innerhalb der Webseite besonders formatiert werden soll.
+
+    tr:nth-child(odd) {
+       background-color: gray ;
+    }
+
 attribute img tag?
 src
 alt
