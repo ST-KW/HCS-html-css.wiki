@@ -112,7 +112,7 @@ Mit dem class-Selektor.
     <div class="warnung">Hier nicht parken!</div>
     <p class="warnung">Hier nicht halten!</p>
 
-Mit Typselektoren, um Elemente eines bestimten Typs anzusprechen.
+Mit Typselektoren, um Elemente eines bestimmten Typs anzusprechen (auch Elementselektoren genannt).
 
     h1 { 
        color: yellowgreen; 
@@ -392,3 +392,38 @@ timing-function
 
 Was macht der CSS Selector +?
 Selektiert Elemente die direkt danach kommen.
+
+Wie definiere ich ein Element in html bez. auf die Syntax?
+
+<element>
+
+Wie setze ich ein Attribut?
+
+attributname="attributwert"
+
+<img src=bild.jpg width=300 height=220 alt="Bild eines Elefanten" />
+
+Grunstrucktur einer html Seite?
+
+<!DOCTYPE html>
+html
+head
+body
+
+Html elemente?
+
+img, hr, a, h1 bis hx, span, div, data, i, body, anker, br, table, input
+
+Unterschied zwischen inline und block elementen?
+
+Block erzeugt immer einen Umbruch.
+https://blog.kulturbanause.de/2009/10/block-inline-elemente-in-html/
+
+Welche Informationen sind im HTML header integriert?
+meta, viewport, links (css, libs, fonts), titel
+
+Warum benutzen wir BEM?
+
+BEM is a design methodology that helps you to create reusable components and code sharing in front-end development.
+
+Wichtig: dass sich das CSS nicht in die "Quere" kommt. CSS soll spezifischer gemacht werden.
