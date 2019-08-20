@@ -126,7 +126,7 @@ Mit Typselektoren, um Elemente eines bestimten Typs anzusprechen.
 Mit Pseudoklassen, wenn ein Element nicht aufgrund seiner semantischen Bedeutung, sondern aufgrund seiner Position innerhalb der Webseite besonders formatiert werden soll.
 
     tr:nth-child(odd) {
-       background-color: gray ;
+       background-color: gray;
     }
 
 *Siehe auch: https://wiki.selfhtml.org/wiki/CSS/Tutorials/Einstieg/Selektoren*
