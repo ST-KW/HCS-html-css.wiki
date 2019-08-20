@@ -129,6 +129,8 @@ Mit Pseudoklassen, wenn ein Element nicht aufgrund seiner semantischen Bedeutung
        background-color: gray ;
     }
 
+*Siehe auch: https://wiki.selfhtml.org/wiki/CSS/Tutorials/Einstieg/Selektoren*
+
 attribute img tag?
 src
 alt
